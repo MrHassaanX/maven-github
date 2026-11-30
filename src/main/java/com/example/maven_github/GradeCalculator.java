@@ -25,6 +25,18 @@ public class GradeCalculator {
             return "Below C";
     }
 
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
     public static void main(String[] args) {
         int m1 = 75, m2 = 68, m3 = 82;
 
